@@ -19,7 +19,10 @@ Repository ini berisi tugas dan latihan praktikum setiap pertemuan. Setiap folde
 | 3 | React Basics: aplikasi Manajemen Buku dan latihan modul | React, Vite | [pertemuan3](./aryofajarpratomo_124140012_pertemuan3) |
 | 4 | Python Dasar: penghitung BMI, pengelolaan nilai mahasiswa, modul matematika, dan latihan modul | Python 3 | [pertemuan4](./aryofajarpratomo_124140012_pertemuan4) |
 | 5 | Python OOP: Sistem Manajemen Perpustakaan Sederhana (abstract class, inheritance, encapsulation, polymorphism) dan latihan modul | Python 3 | [pertemuan5](./aryofajarpratomo_124140012_pertemuan5) |
+<<<<<<< HEAD
 | 6 | Pyramid Framework: RESTful API Manajemen Matakuliah (CRUD, validasi, migrasi Alembic) dan latihan modul CRUD Mahasiswa | Pyramid, SQLAlchemy, Alembic, PostgreSQL | [pertemuan6](./aryofajarpratomo_124140012_pertemuan6) |
+=======
+>>>>>>> 2a46b0555a6f2cb8009a712d8fca81d7f2809dd9
 
 ## Struktur Repository
 
@@ -30,8 +33,11 @@ pemrograman_web_itera_124140012/
 ├── aryofajarpratomo_124140012_pertemuan3/    # React – Manajemen Buku
 ├── aryofajarpratomo_124140012_pertemuan4/    # Python Dasar
 ├── aryofajarpratomo_124140012_pertemuan5/    # Python OOP – Sistem Perpustakaan
+<<<<<<< HEAD
 ├── aryofajarpratomo_124140012_pertemuan6/    # Pyramid – API Manajemen Matakuliah
 ├── .gitattributes
+=======
+>>>>>>> 2a46b0555a6f2cb8009a712d8fca81d7f2809dd9
 ├── .gitignore
 └── README.md
 ```

@@ -20,6 +20,7 @@ Repository ini berisi tugas dan latihan praktikum setiap pertemuan. Setiap folde
 | 4 | Python Dasar: penghitung BMI, pengelolaan nilai mahasiswa, modul matematika, dan latihan modul | Python 3 | [pertemuan4](./aryofajarpratomo_124140012_pertemuan4) |
 | 5 | Python OOP: Sistem Manajemen Perpustakaan Sederhana (abstract class, inheritance, encapsulation, polymorphism) dan latihan modul | Python 3 | [pertemuan5](./aryofajarpratomo_124140012_pertemuan5) |
 | 6 | Pyramid Framework: RESTful API Manajemen Matakuliah (CRUD, validasi, migrasi Alembic) dan latihan modul CRUD Mahasiswa | Pyramid, SQLAlchemy, Alembic, PostgreSQL | [pertemuan6](./aryofajarpratomo_124140012_pertemuan6) |
+| 7 | Basis Data: REST API Perpustakaan dengan relasi Penulis–Buku (CRUD, Marshmallow, service layer, migrasi Alembic, pytest) dan latihan modul ProductsAPI | Pyramid, SQLAlchemy, Alembic, Marshmallow, PostgreSQL, pytest | [pertemuan7](./aryofajarpratomo_124140012_pertemuan7) |
 
 ## Struktur Repository
 
@@ -31,6 +32,7 @@ pemrograman_web_itera_124140012/
 ├── aryofajarpratomo_124140012_pertemuan4/    # Python Dasar
 ├── aryofajarpratomo_124140012_pertemuan5/    # Python OOP – Sistem Perpustakaan
 ├── aryofajarpratomo_124140012_pertemuan6/    # Pyramid – API Manajemen Matakuliah
+├── aryofajarpratomo_124140012_pertemuan7/    # SQLAlchemy & Alembic – API Perpustakaan
 ├── .gitattributes
 ├── .gitignore
 └── README.md
@@ -45,5 +47,6 @@ pemrograman_web_itera_124140012/
 | 4 | Masuk ke folder pertemuan, lalu jalankan `python tugas1_bmi.py`, `python tugas2_nilai_mahasiswa.py`, dan `python main.py`. |
 | 5 | Masuk ke folder `tugas_perpustakaan`, lalu jalankan `python main.py` (demo) atau `python main.py --menu` (menu interaktif). |
 | 6 | Masuk ke folder proyek Pyramid, lalu jalankan `pip install -e ".[testing]"`, `alembic -c development.ini upgrade head`, `python -m pyramid_mahasiswa.scripts.initialize_db development.ini`, dan `pserve development.ini --reload` (butuh PostgreSQL). |
+| 7 | Masuk ke `Tugas/aryofajarpratomo_124140012_pertemuan7`, salin `.env.example` menjadi `.env`, lalu jalankan `pip install -e ".[testing]"`, `alembic -c development.ini upgrade head`, `python -m perpustakaan_api.scripts.initialize_db`, `pserve development.ini`, dan `pytest -v` (butuh PostgreSQL). |
 
 Rincian lengkap ada di README masing-masing folder.
